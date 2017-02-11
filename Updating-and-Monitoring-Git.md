@@ -1,6 +1,8 @@
 ALL of these commands need to be accessed through the Git BASH command line, as explained in 'Integrating Git and Eclipse'.
 
-To update github after making changes, type: git add * (Enter) git commit -m "add comment here" (Enter) git push origin (branch name)
+To update github after making changes, type: git add * (Enter) 
+git commit -m "add comment here" (Enter) 
+git push origin (branch name)
 
 To create your own branch, type: git checkout -b [name_of_your_new_branch]
 
