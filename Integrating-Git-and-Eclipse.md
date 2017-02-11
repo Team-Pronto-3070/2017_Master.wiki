@@ -12,7 +12,7 @@ Otherwise, continue with the following three steps:
 
 Then, type: git init (press enter after this line)
 
-Then: git remote add origin https://github.com/Team-Pronto-3070/2017_Test.git (this is the URL of the project)
+Then: git remote add origin https://github.com/Team-Pronto-3070/2017_Master.git (this is the URL of the project)
 
 To add files: git pull origin master
 
