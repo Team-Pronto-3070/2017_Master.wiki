@@ -1,10 +1,10 @@
-### Welcome to the 2017_Test wiki!
+### Welcome to the 2017_Master wiki!
 
 First, open the folder where you want to put the program with the command line using File Explorer (your workspace).
 
 Right-click the folder and select 'Git Bash'.
 
-If importing an existing git project (most likely case) simply type: git clone https://github.com/Team-Pronto-3070/2017_Test.git (this is the URL of the project)
+If importing an existing git project (most likely case) simply type: git clone https://github.com/Team-Pronto-3070/2017_Master.git (this is the URL of the project)
 
 Then, cd into this directory
 
