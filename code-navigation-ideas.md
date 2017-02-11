@@ -1,6 +1,6 @@
 different ideas for making the code easier to navigate/read
 
-#1 //find
+# //find
 in each section, put a comment similar to this:
 
 //Find<SectionName>
