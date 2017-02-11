@@ -20,6 +20,6 @@ This will add a .git folder to your workspace. To add it to Eclipse, go to File-
 
 Under 'Select Root Directory', select your workspace and hit Okay
 
-The file you are looking for is 'Test01'. If it is in the list of projects, check the box next to it and hit Finish
+The file you are looking for is 'FinalRobot'. If it is in the list of projects, check the box next to it and hit Finish
 
-This will give you the master version of 2017_Test. See the next page to see how to update the code and make your own branch.
+This will give you the master version of 2017_Master. See the next page to see how to update the code and make your own branch.
