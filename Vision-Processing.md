@@ -1,0 +1,8 @@
+Good Vision Help at Chief Delphi
+[here](https://www.chiefdelphi.com/forums/showthread.php?t=153233&highlight=vision+reflection)
+
+One way to eliminate specular reflection is to polarize the light going in and filter the light coming back. As I mentioned, a retroreflector changes polarization. Well, a specular reflection does not change polarization. So, you could polarize the illumination using a linear polarizer, then filter your return light with another polarizer, and provide an adjustment of angle. Change the polarization angle between the camera and the light and you should see reduced intensity in specular reflections while not losing the retroreflected intensity. If you want to try that, there are cheap linear polarizer sheets available out there for less than $10. It takes some experimentation because the tape isn't as predictable as the retroreflector, but you can find an angle that maximizes retroreflector return while minimizing specular reflection return.
+
+Specular reflections aside, the important thing is that your targets are rectangles. Please make sure your illuminator doesn't look like a rectangle in specular reflections. That's another good reason for a ring light: it's a circle, not a rectangle.
+
+After you get the image, you want to extract the correct color plane that corresponds to your illumination. Then, you threshold that image and "find the rectangles". I put that last part in quotes because it involves some math (like a thresholding operation, edge detection, hough transform on the edge detection, search of the HT space, etc) that is really the "fun" part of the vision challenge. I don't want to spoil that for you.
