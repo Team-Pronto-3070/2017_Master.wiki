@@ -1,8 +1,8 @@
 Upgrade to Windows SP1
 Install .NET 4.6.1 (NDP462-KB3151800-x86-x64-AllOS-ENU.exe)
 
-1. Download and install appropriate jdk from oracle (use 64 bit for 64 bit windows)
-2. Download and install Eclipse. 
+1. Download and install appropriate jdk from oracle (use 64 bit for 64 bit windows), look at [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+2. Download and install Eclipse from [http://www.eclipse.org/downloads/](http://www.eclipse.org/downloads/)
 3. Choose Eclipse IDE for Java Developers
  
 
