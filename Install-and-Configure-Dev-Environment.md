@@ -1,11 +1,12 @@
-Upgrade to Windows SP1
-Install .NET 4.6.1 (NDP462-KB3151800-x86-x64-AllOS-ENU.exe)
+### System Prerequisites
+* For Window 7, upgrade to Windows SP1
+* Install .NET 4.6.1 (or 4.6.2) 
 
+### Software Installation
 1. Download and install appropriate jdk from oracle (use 64 bit for 64 bit windows), look at [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. Download and install Eclipse from [http://www.eclipse.org/downloads/](http://www.eclipse.org/downloads/)
-3. Choose Eclipse IDE for Java Developers
+3. Install IDE and choose Eclipse IDE for Java Developers
  
-
 FRC 2017 Update Suite 
 Reference this web site for more detail
 https://wpilib.screenstepslive.com/s/4485/m/13810/l/599669-installing-the-frc-2017-update-suite-all-languages
